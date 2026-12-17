@@ -1,0 +1,17 @@
+# Xtreme Performance and Automotive Center — demo site
+
+Demo concept built for a sales pitch. Not the business's official site.
+
+- **Business:** 112 Don Currie Dr, Jarrell, TX 76537 · (254) 773-8007
+- **Look:** Teko + Rubik; asphalt black + heat orange, animated tachometer.
+- **Photos:** None yet: Chrome went offline before photos could be pulled. Build slots marked IMAGE SLOT.
+- **Stack:** plain HTML/CSS/JS, no build. Fonts self-hosted (OFL). Strict CSP, security headers in `_headers` and `vercel.json`. Hours live in `data/hours.json` (owner edits one file; open/closed status is computed in Central Time).
+- **Accessibility:** skip link, keyboard nav, labelled forms with inline errors, reduced-motion support, axe-core scan clean at desktop and mobile.
+- **Forms:** demo only, nothing is sent. Wire to a real endpoint and validate on the server before launch.
+
+## To confirm with the owner (marked * on the page)
+- ALL services lists
+- Hours (placeholder M-F 8-6)
+- 'Just off I-35'
+- Owner: Jason Kelly (sole proprietor per sales tax permit)
+- Real photos
