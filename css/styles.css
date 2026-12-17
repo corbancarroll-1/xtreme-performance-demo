@@ -162,3 +162,6 @@ h1 span{display:block}
 .vo-grid p{font-size:1.08rem}
 .vo-grid footer{color:var(--muted);font-size:.9rem}
 @media (max-width:860px){.vo-grid{grid-template-columns:1fr}}
+.shot{margin:0}
+.shot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid #2a2a2a;filter:saturate(1.05) contrast(1.03)}
+.shot figcaption{margin-top:.6rem;color:var(--muted);font-size:.9rem;text-transform:uppercase;letter-spacing:.1em}
