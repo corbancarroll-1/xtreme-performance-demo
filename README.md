@@ -10,8 +10,8 @@ Demo concept built for a sales pitch. Not the business's official site.
 - **Forms:** demo only, nothing is sent. Wire to a real endpoint and validate on the server before launch.
 
 ## To confirm with the owner (marked * on the page)
-- ALL services lists
-- Hours (placeholder M-F 8-6)
+- Most services (truck, diesel, differential, diagnostics confirmed by reviews)
+- Hours confirmed on Google: Mon-Fri 8-5
 - 'Just off I-35'
 - Owner: Jason Kelly (sole proprietor per sales tax permit)
 - Real photos

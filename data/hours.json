@@ -1,34 +1,34 @@
 {
-  "_howto": "Edit this one file to change hours. 24h times, Central Time. Each day is a list of [open, close]. Add holidays under exceptions like {\"date\":\"2026-12-25\",\"closed\":true,\"label\":\"Christmas\"}. Set notice to show a banner, or leave it empty. NOTE: these hours are a placeholder until confirmed with the shop.",
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Each day is a list of [open, close]. Add holidays under exceptions like {\"date\":\"2026-12-25\",\"closed\":true,\"label\":\"Christmas\"}. Set notice to show a banner, or leave it empty.",
   "weekly": {
     "mon": [
       [
         "08:00",
-        "18:00"
+        "17:00"
       ]
     ],
     "tue": [
       [
         "08:00",
-        "18:00"
+        "17:00"
       ]
     ],
     "wed": [
       [
         "08:00",
-        "18:00"
+        "17:00"
       ]
     ],
     "thu": [
       [
         "08:00",
-        "18:00"
+        "17:00"
       ]
     ],
     "fri": [
       [
         "08:00",
-        "18:00"
+        "17:00"
       ]
     ],
     "sat": [],
